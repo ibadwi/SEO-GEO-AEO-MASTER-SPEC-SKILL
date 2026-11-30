@@ -1,8 +1,8 @@
-# SEO + AEO Master Spec · المواصفة الشاملة لتحسين محركات البحث والإجابة
+# SEO + GEO + AEO Master Spec · المواصفة الشاملة لتحسين محركات البحث والظهور في الإجابات التوليدية
 
-> **EN:** One open, bilingual implementation and audit spec for technical SEO, content, structured data, Arabic/RTL, all languages and scripts, and AEO (Answer Engine Optimization) / LLM optimization. Drop it into any web project and ask: `Implement docs/seo/SEO-AEO-MASTER-SPEC.md in full`.
+> **EN:** One open, bilingual implementation and audit spec for technical SEO, content, structured data, Arabic/RTL, all languages and scripts, and AEO (Answer Engine Optimization) and GEO (Generative Engine Optimization). Drop it into any web project and ask: `Implement docs/seo/SEO-AEO-MASTER-SPEC.md in full`.
 >
-> **AR:** مواصفة مفتوحة ثنائية اللغة للتنفيذ والتدقيق تغطي السيو التقني، والمحتوى، والبيانات المنظمة، والعربية وRTL، وكل اللغات والأنظمة الكتابية، وتحسين محركات الإجابة AEO وتحسين الظهور في نماذج الذكاء الاصطناعي. ضعها في أي مشروع ويب ثم اطلب: `نفّذ docs/seo/SEO-AEO-MASTER-SPEC.md بالكامل`.
+> **AR:** مواصفة مفتوحة ثنائية اللغة للتنفيذ والتدقيق تغطي السيو التقني، والمحتوى، والبيانات المنظمة، والعربية وRTL، وكل اللغات والأنظمة الكتابية، وتحسين محركات الإجابة AEO وتحسين الظهور في محركات الذكاء الاصطناعي التوليدي GEO. ضعها في أي مشروع ويب ثم اطلب: `نفّذ docs/seo/SEO-AEO-MASTER-SPEC.md بالكامل`.
 
 **Start with · ابدأ بـ:** the *Start here* section (which sections apply + the first-week 20 actions); to review an existing site, use **audit mode** (§0) and the **site blueprint** (§35) · قسم *ابدأ من هنا* (الأقسام المنطبقة وأهم 20 إجراء في الأسبوع الأول)؛ ولمراجعة موقع قائم استخدم **وضع التدقيق** (§0) و**مخطط الموقع** (§35).
 
@@ -1034,6 +1034,19 @@ Goal: be the source answer engines quote — Google featured snippets, People Al
 
 ---
 
+### 22.10 GEO readiness · جاهزية GEO
+
+Use these checks for priority pages. Record each as pass, fail, or not applicable with a URL and supporting evidence. · طبّق الفحوص على الصفحات ذات الأولوية وسجّل لكل بند ناجح أو غير ناجح أو لا ينطبق، مع الرابط والدليل.
+
+- [ ] [H] Verify that priority pages are publicly accessible, eligible for discovery on the target surface (§22.6), and expose the essential facts in visible text.
+  - تحقّق من إتاحة الصفحات ذات الأولوية للعامة وأهليتها للاكتشاف على المحرك المستهدف (§22.6)، ومن ظهور الحقائق الأساسية كنص واضح.
+- [ ] [H] Link material factual claims to primary sources where available. For original research, publish the scope, collection date, and method beside the findings.
+  - اربط الادعاءات الجوهرية بمصادرها الأولية عند توفرها. وفي الأبحاث الأصلية انشر نطاق الدراسة وتاريخ جمع البيانات ومنهجيتها بجوار النتائج.
+- [ ] [M] Check that each key passage identifies its subject and includes the units, date, and geographical scope where relevant. Keep author or publisher identity consistent across the page and supporting profiles (§23).
+  - تحقّق من تسمية الكيان المقصود في كل فقرة أساسية وذكر الوحدات والتاريخ والنطاق الجغرافي عند الحاجة. حافظ على اتساق هوية المؤلف أو الناشر بين الصفحة والملفات التعريفية المرجعية (§23).
+
+---
+
 ## 23. Off-site authority & entity building · السلطة خارج الموقع وبناء الكيان
 
 Answer engines and rankings both lean on what the rest of the web says about you. This section is mostly owner/marketing work; the agent prepares assets, lists and tracking.
@@ -1124,6 +1137,17 @@ Engine behavior changes often; re-check each vendor's crawler and publisher docu
 | Prompt · السؤال | Lang | Engine | Mentioned | Cited URL | Position | Competitors | Errors | Date |
 |---|---|---|---|---|---|---|---|---|
 | … | ar / en | ChatGPT / Perplexity / Gemini / Copilot / AI Mode | y / n | … | 1–n | … | … | YYYY-MM-DD |
+
+---
+
+### 24.4 GEO observation protocol · بروتوكول رصد GEO
+
+- [ ] [M] Version the prompt set in §24.3. Give each question a stable ID and record its exact wording, language, intent, and whether it names the brand. Use separate Arabic and English sets when both markets apply.
+  - احفظ نسخة مرقّمة من مجموعة الأسئلة في §24.3. امنح كل سؤال معرّفاً ثابتاً وسجّل نصه ولغته وغرضه وما إذا كان يذكر العلامة. استخدم مجموعتين مستقلتين للعربية والإنجليزية عندما ينطبق السوقان.
+- [ ] [M] For each run, record the date, engine and surface, search mode, language and locale, prompt ID, response evidence, brand mention, and cited URLs. Verify attributed claims against the cited page and classify them as accurate, inaccurate or unverifiable. Record unavailable surfaces, failed runs and queries with no generated answer separately.
+  - سجّل لكل تشغيل التاريخ والمحرك والواجهة ووضع البحث واللغة والمنطقة ومعرّف السؤال ودليل الإجابة وذكر العلامة والروابط المستشهد بها. طابق الادعاءات المنسوبة مع الصفحة المستشهد بها وصنّفها إلى صحيحة أو غير دقيقة أو متعذّرة التحقق. وثّق الواجهات غير المتاحة والمحاولات الفاشلة والأسئلة التي لم تظهر لها إجابة توليدية كلّاً على حدة.
+- [ ] [M] Report by engine, language, and branded/unbranded prompts. Calculate mention rate and owned-site citation rate as answers with the respective observation divided by completed generated answers. Count each answer once per metric. Report accurate claims divided by verifiable attributed claims, and list unverifiable claims separately. Include numerators and denominators, coverage and date range. Use N/A when the denominator is zero.
+  - اعرض النتائج بحسب المحرك واللغة وما إذا كان السؤال يذكر العلامة. احسب معدل الذكر ومعدل الاستشهاد بالموقع بقسمة عدد الإجابات التي تحقّق فيها كل مؤشر على عدد الإجابات التوليدية المكتملة. احسب كل إجابة مرة واحدة لكل مؤشر. اعرض عدد الادعاءات الصحيحة مقسوماً على الادعاءات المنسوبة القابلة للتحقق، واذكر المتعذّر التحقق منها على حدة. أدرج البسط والمقام والتغطية والفترة الزمنية. استخدم «لا ينطبق» عند كون المقام صفراً.
 
 ---
 
@@ -1489,6 +1513,8 @@ Nothing counts as done until it is verified. Use the table to verify each sectio
 | 25 | Redirect-map test on 100+ old URLs<br>اختبار خريطة التحويل | 100% single 301 to the right page<br>كل الروابط تحويل واحد للصفحة الصحيحة |
 | 27 | Load page with consent rejected; check network tab<br>تحميل الصفحة مع رفض الموافقة | No non-essential trackers fire; CLS unaffected<br>لا تعمل أدوات التتبع غير الضرورية ولا يتأثر CLS |
 
+For GEO, verify §22.10 against the sampled pages and collect the response evidence required by §24.4. The sitemap crawl covers on-site checks. · للتحقق من GEO، طبّق §22.10 على الصفحات في العينة واجمع أدلة الإجابات المطلوبة في §24.4. يغطي سكربت الزحف فحوص الموقع.
+
 ### 30.2 Quick commands · أوامر سريعة
 
 ```bash
@@ -1848,6 +1874,12 @@ Score after every audit and after every major release; store the scores with the
 
 ---
 
+### 31.5 GEO audit results · نتائج تدقيق GEO
+
+Report readiness as passed checks ÷ applicable checks in §22.10 for the sampled pages. Give the sample size, count unverified checks separately, and report incomplete readiness when checks remain unverified. Report observed mentions, citations and attribution accuracy separately using §24.4. Use “not measured” when no observation run was performed. · اعرض الجاهزية كنسبة الفحوص الناجحة إلى الفحوص المنطبقة في §22.10 للصفحات التي شملتها العينة. اذكر حجم العينة وعدد الفحوص التي لم يُتحقق منها وأشر إلى أن التقييم غير مكتمل عند وجودها. اعرض الذكر والاستشهاد ودقة النسبة وفق §24.4 في نتائج مستقلة. استخدم «لم يُقَس» عند عدم إجراء اختبار رصد.
+
+---
+
 ## 32. Operations & governance · التشغيل والحوكمة
 
 ### 32.1 CI/CD gates · بوابات CI/CD
@@ -1903,7 +1935,7 @@ Score after every audit and after every major release; store the scores with the
 |---|---|---|
 | SEO | تحسين محركات البحث | Making pages discoverable, understandable and rankable · جعل الصفحات قابلة للاكتشاف والفهم والترتيب |
 | AEO | تحسين محركات الإجابة | Making content the source answer engines quote · جعل المحتوى المصدر الذي تقتبسه محركات الإجابة |
-| GEO / LLM SEO | تحسين الظهور في الذكاء الاصطناعي التوليدي | AEO focused on generative AI answers · AEO مع التركيز على إجابات الذكاء الاصطناعي التوليدي |
+| GEO / LLM SEO | تحسين الظهور في الذكاء الاصطناعي التوليدي | Improving and measuring visibility and attribution in generative answers (§§22.10, 24.4) · تحسين وقياس الظهور والاستشهاد في الإجابات التوليدية (§22.10 و§24.4) |
 | SERP | صفحة نتائج البحث | The results page · صفحة النتائج |
 | Crawling | الزحف | Bots fetching pages · جلب البوتات للصفحات |
 | Indexing | الفهرسة | Storing pages for retrieval · حفظ الصفحات لاسترجاعها |
@@ -2149,6 +2181,8 @@ When auditing a site, output this table for every row of §35.1, §35.3, §35.4 
 |---|---|---|---|---|---|
 | e.g. Privacy policy | Required | Missing · غير موجودة | `/privacy` → 404 | Publish a privacy policy in every language and link it in the footer · انشر سياسة خصوصية بكل لغة واربطها في التذييل | [H] |
 | e.g. `/.well-known/security.txt` | Recommended | Exists, expired · موجود ومنتهي | `Expires: 2025-01-01` | Renew `Expires` · جدّد تاريخ الانتهاء | [L] |
+
+Include the GEO readiness and observation results from §31.5 when generative search is in scope. · أدرج نتائج جاهزية GEO والظهور المرصود وفق §31.5 عندما يكون البحث التوليدي ضمن نطاق التدقيق.
 
 Status values · قيم الحالة: OK · Missing · Wrong · Not indexable (but should be) · Indexable (but shouldn't be) · n.a. — موجود وسليم · غير موجود · خاطئ · غير قابل للفهرسة (ويجب أن يكون) · قابل للفهرسة (ولا يجب) · لا ينطبق.
 
