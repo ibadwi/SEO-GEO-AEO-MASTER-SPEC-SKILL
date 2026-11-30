@@ -1,4 +1,4 @@
-# SEO + AEO Master Spec · المواصفة الشاملة لتحسين محركات البحث والإجابة
+# SEO + GEO + AEO Master Spec · المواصفة الشاملة لتحسين محركات البحث والظهور في الإجابات التوليدية
 
 **English** · [العربية](#بالعربية)
 
@@ -7,6 +7,8 @@ An open, bilingual (English + Arabic) specification that AI coding agents and hu
 - One file, [`SEO-AEO-MASTER-SPEC.md`](SEO-AEO-MASTER-SPEC.md): every requirement in English with its Arabic version directly under it, one checkbox per requirement, severity tags `[C]` `[H]` `[M]` `[L]` `[I]`.
 - **Audit mode** (§0) and a **site blueprint** (§35): the pages, page sections, root files, head tags, HTTP settings and platform settings every website should have — so any site can be reviewed and told exactly what is missing or wrong.
 - A dependency-free crawl script, [`scripts/seo_audit.py`](scripts/seo_audit.py), that checks every URL in a sitemap and fails CI on critical issues.
+
+**GEO (Generative Engine Optimization)** covers citation readiness and repeatable measurement of brand mentions, site citations, and attribution accuracy in generated answers (§§22.10, 24.4, 31.5).
 
 ## What's inside
 
@@ -66,6 +68,8 @@ MIT — see [LICENSE](LICENSE). The original audit knowledge base was derived fr
 ---
 
 ## بالعربية
+
+يغطي **GEO (تحسين الظهور في محركات الذكاء الاصطناعي التوليدي)** جاهزية المحتوى للاستشهاد وقياس ذكر العلامة والاستشهاد بالموقع ودقة المعلومات المنسوبة إليه (§22.10 و§24.4 و§31.5).
 
 مواصفة مفتوحة المصدر ثنائية اللغة (عربي + إنجليزي) يتبعها وكلاء البرمجة بالذكاء الاصطناعي والبشر **لتنفيذ** أو **تدقيق** تحسين محركات البحث (SEO) وتحسين محركات الإجابة (AEO) في أي موقع: السيو التقني، والمحتوى، والبيانات المنظمة، والعربية وRTL وكل اللغات، ومحركات البحث بالذكاء الاصطناعي، والسلطة خارج الموقع، ونقل المواقع، والخصوصية، والقوالب، والتحقق، والدرجات.
 
