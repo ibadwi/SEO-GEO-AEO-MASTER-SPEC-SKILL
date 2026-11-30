@@ -2,6 +2,10 @@
 
 All notable changes to this spec. Dates are year-month. · كل التغييرات المهمة في هذه المواصفة.
 
+## 1.4 — 2026-11-30
+
+- Added bilingual GEO readiness checks, a repeatable observation protocol, and separate reporting for site readiness and observed visibility. · إضافة فحوص جاهزية GEO باللغتين، وبروتوكول رصد قابل للتكرار، ونتائج مستقلة للجاهزية والظهور المرصود.
+
 ## 1.3 — 2026-11-17
 - Completed Google AI-feature eligibility, optional-file/schema clarification and preview-control verification in §22.6. · استكمال أهلية ميزات Google وتوضيح اختيارية الملفات والمخططات وخطوات التحقق من ضوابط المعاينة.
 - Corrected the unsupported Search Console generative-AI setting claim in §19 and §35.6; documented Googlebot and page-level controls instead. · تصحيح ادعاء إعداد الذكاء الاصطناعي في Search Console وتوثيق Googlebot وضوابط الصفحة.
